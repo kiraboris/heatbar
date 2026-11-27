@@ -10,14 +10,15 @@ Install it on each Mac. Each copy reads its own sensors, finds the other copies 
 
 The menu bar shows this Mac's temperature, with a ⚠︎ when another Mac is not cool. Under **Menu bar shows…** you can switch it to the hottest Mac, with its name.
 
-## Requirements
+## Requirements (they are important!)
 
 - macOS 13 or later.
 - Apple Silicon for temperature readings. Intel Macs can run HeatBar to watch other Macs, but show no readings of their own.
-- [Tailscale](https://tailscale.com) on every Mac, signed in to the same tailnet. Without it HeatBar only shows the local Mac and serves nothing.
+- [Tailscale](https://tailscale.com) on every Mac, signed in to the same tailnet. Without it, HeatBar only shows the local Mac. It **doesn't** brodcast on the unprotected LAN, by design. You can open a PR and prove me wrong. 
 
 ## Install
 
+I don't have an AppleID at the moment, so the release bundle is not signed yet. 
 Download `HeatBar-2.1.1.zip`, unzip it, and run:
 
 ```bash
