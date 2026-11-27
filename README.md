@@ -16,11 +16,13 @@ The menu bar shows this Mac's temperature, with a ⚠︎ when another Mac is not
 
 ## How is this different from Stats or iStat Menus?
 
-[Stats](https://github.com/exelban/stats) and [iStat Menus](https://bjango.com/mac/istatmenus/) show the Mac they run on, in far more detail than HeatBar. HeatBar does one thing: it shows the temperatures of all your Macs together.
+[Stats](https://github.com/exelban/stats) and [iStat Menus](https://bjango.com/mac/istatmenus/) are full system monitors for the Mac they run on. HeatBar is built for watching all your Macs at once.
 
-- **No setup per Mac.** Tailscale already knows your Macs, and HeatBar asks it. Bjango's iStat Server and iStat View can show other Macs too, but you add each one by its address and pair it with a code.
+- **Temperatures and alerts for free.** Stats can watch other Macs through its [System Stats](https://system-stats.com/) cloud service, where temperatures and alerts are part of the paid plan. HeatBar includes both.
+- **No account, no cloud.** Your Macs talk to each other directly over your tailnet, and nothing leaves it.
+- **No setup per Mac.** Tailscale already knows your Macs, and HeatBar asks it. With Bjango's iStat Server and iStat View, you add each Mac by its address and pair it with a code.
 - **Alerts reach you.** The notification shows on the Mac you're using, not on the hot Mac nobody is looking at.
-- **Free and open source**, under the MIT license.
+- **Open source**, under the MIT license.
 
 ## Requirements (they are important!)
 
