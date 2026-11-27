@@ -8,7 +8,7 @@ HeatBar shows the chip temperature of every Mac on your Tailscale network in one
 
 It's made for the Mac that sits in a cupboard with no screen: a Mac mini or Mac Studio running as a home server, a build machine, or a local LLM box.
 
-<img src="docs/menu.png" width="358" alt="HeatBar menu showing two Macs">
+<img src="docs/menu.png" width="354" alt="HeatBar menu showing two Macs">
 
 Install it on each Mac. Each copy reads its own sensors and finds the other copies on the tailnet by itself, so there are no addresses to type in and nothing to pair.
 
