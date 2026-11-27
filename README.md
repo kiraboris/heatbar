@@ -2,23 +2,35 @@
 
 # HeatBar
 
-HeatBar is a small menu-bar app that shows the chip temperature of every Mac on your Tailscale network.
+**See how hot your headless Mac mini is, right from your laptop's menu bar.**
 
-Install it on each Mac. Each copy reads its own sensors, finds the other copies on the tailnet by itself, and shows them all in one menu. If one of your Macs runs hot, starts throttling, or stops answering, you get a notification on the Mac you're using.
+HeatBar shows the chip temperature of every Mac on your Tailscale network in one menu. When one of them runs hot, starts throttling, or goes offline, you get a notification on the Mac you're using.
+
+It's made for the Mac that sits in a cupboard with no screen: a Mac mini or Mac Studio running as a home server, a build machine, or a local LLM box.
 
 <img src="docs/menu.png" width="358" alt="HeatBar menu showing two Macs">
 
+Install it on each Mac. Each copy reads its own sensors and finds the other copies on the tailnet by itself, so there are no addresses to type in and nothing to pair.
+
 The menu bar shows this Mac's temperature, with a ⚠︎ when another Mac is not cool. Under **Menu bar shows…** you can switch it to the hottest Mac, with its name.
+
+## How is this different from Stats or iStat Menus?
+
+[Stats](https://github.com/exelban/stats) and [iStat Menus](https://bjango.com/mac/istatmenus/) show the Mac they run on, in far more detail than HeatBar. HeatBar does one thing: it shows the temperatures of all your Macs together.
+
+- **No setup per Mac.** Tailscale already knows your Macs, and HeatBar asks it. Bjango's iStat Server and iStat View can show other Macs too, but you add each one by its address and pair it with a code.
+- **Alerts reach you.** The notification shows on the Mac you're using, not on the hot Mac nobody is looking at.
+- **Free and open source**, under the MIT license.
 
 ## Requirements (they are important!)
 
 - macOS 13 or later.
 - Apple Silicon for temperature readings. Intel Macs can run HeatBar to watch other Macs, but show no readings of their own.
-- [Tailscale](https://tailscale.com) on every Mac, signed in to the same tailnet. Without it, HeatBar only shows the local Mac. It **doesn't** brodcast on the unprotected LAN, by design. You can open a PR and prove me wrong. 
+- [Tailscale](https://tailscale.com) on every Mac, signed in to the same tailnet. Without it, HeatBar only shows the local Mac. It **doesn't** broadcast on the unprotected LAN, by design. You can open a PR and prove me wrong. 
 
 ## Install
 
-I don't have an AppleID at the moment, so the release bundle is not signed yet. 
+I don't have an Apple Developer account at the moment, so the release bundle is not signed yet. 
 Download `HeatBar-2.1.1.zip`, unzip it, and run:
 
 ```bash
